@@ -18,4 +18,5 @@ python guess_game.py
 
 ## What I found tricky
 
-<apni baat likho>
+Pehle input() ka result string tha, to int() lagana bhool gaya.
+Loop kab break karna hai, ye samajhne mein time laga.
